@@ -118,16 +118,6 @@
 <br>
 <br>
 
-<div align="center">
-  <img src="assets/images/now-playing.svg" width="195" />
-<br>
-<p align="center">
-<a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31mx7emupobxvk5nnxx2pgaubwdy&cover_image=true&theme=natemoo-re&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=7d618d&bar_color_cover=false" width="450">
-  </a>
-</p>
-</div>
-
 <p align="center">
   <img src="assets/images/socials.svg" width="170" />
 </p>
